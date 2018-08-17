@@ -1,0 +1,5 @@
+This plugin doesn't do anything on its own other than exposing game status to other programs. To make use of it you have to download additional software, listed below.
+
+If you're a developer and would like your project to be listed on this page, please submit an issue.
+
+## Overlays
