@@ -3,3 +3,5 @@ This plugin doesn't do anything on its own other than exposing game status to ot
 If you're a developer and would like your project to be listed on this page, please submit an issue.
 
 ## Overlays
+
+[Stream overlay by opl](https://github.com/opl-/beatsaber-stream-overlay)
