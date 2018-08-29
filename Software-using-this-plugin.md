@@ -4,4 +4,6 @@ If you're a developer and would like your project to be listed on this page, ple
 
 ## Overlays
 
+[Stream overlay by Reselim](https://github.com/Reselim/beat-saber-overlay)
+
 [Stream overlay by opl](https://github.com/opl-/beatsaber-stream-overlay)
