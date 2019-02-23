@@ -4,9 +4,11 @@ If you're a developer and would like your project to be listed on this page, ple
 
 ## Overlays
 
-[Stream overlay by Reselim](https://github.com/Reselim/beat-saber-overlay)
+[Song info overlay by Reselim](https://github.com/Reselim/beat-saber-overlay)
 
-[Stream overlay by opl](https://github.com/opl-/beatsaber-stream-overlay)
+[Song info by opl](https://github.com/opl-/beatsaber-stream-overlay)
+
+[Note hit overlay by ItsNovaHere](https://github.com/ItsNovaHere/hitoverlay)
 
 ## Others
 
