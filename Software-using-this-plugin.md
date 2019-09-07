@@ -6,6 +6,8 @@ If you're a developer and would like your project to be listed on this page, ple
 
 [Song info overlay by Reselim](https://github.com/Reselim/beat-saber-overlay)
 
+[Song info overlay by Megalon (reskin of Reselim's)](https://github.com/megalon/beat-saber-overlay)
+
 [Song info by opl](https://github.com/opl-/beatsaber-stream-overlay)
 
 [Note hit overlay by ItsNovaHere](https://github.com/ItsNovaHere/hitoverlay)
