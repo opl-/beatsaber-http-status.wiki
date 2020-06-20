@@ -15,3 +15,5 @@ If you're a developer and would like your project to be listed on this page, ple
 ## Others
 
 [Philips Hue integration by ShepherdJerred](https://github.com/ShepherdJerred/huesaber)
+
+[MSI RGB integration by goopsie](https://github.com/goopsie/msirgbeatsaber)
