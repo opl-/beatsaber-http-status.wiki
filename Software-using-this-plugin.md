@@ -4,18 +4,19 @@ If you're a developer and would like your project to be listed on this page, ple
 
 ## Overlays
 
-[Song info overlay by Reselim](https://github.com/Reselim/beat-saber-overlay)
+- [Song info overlay by Reselim](https://github.com/Reselim/beat-saber-overlay)
+    - Note: The URL listed in Reselim's readme is no longer correct. Use <http://reselim.github.io/beat-saber-overlay/> instead of <http://reselim.github.io/overlay/> or the overlay will not load and you'll be shown a 404 page.
 
-[Song info overlay by Megalon (reskin of Reselim's)](https://github.com/megalon/beat-saber-overlay)
+- [Song info overlay by Megalon (reskin of Reselim's)](https://github.com/megalon/beat-saber-overlay)
 
-[Song info by opl](https://github.com/opl-/beatsaber-stream-overlay)
+- [Song info by opl](https://github.com/opl-/beatsaber-stream-overlay)
 
-[Note hit overlay by ItsNovaHere](https://github.com/ItsNovaHere/hitoverlay)
+- [Note hit overlay by ItsNovaHere](https://github.com/ItsNovaHere/hitoverlay)
 
 ## Others
 
-[Philips Hue integration by ShepherdJerred](https://github.com/ShepherdJerred/huesaber)
+- [Philips Hue integration by ShepherdJerred](https://github.com/ShepherdJerred/huesaber)
 
-[MSI RGB integration by goopsie](https://github.com/goopsie/msirgbeatsaber)
+- [MSI RGB integration by goopsie](https://github.com/goopsie/msirgbeatsaber)
 
-[LIFX integration by tchesket](https://github.com/tchesket/lifx-saber)
+- [LIFX integration by tchesket](https://github.com/tchesket/lifx-saber)
