@@ -15,6 +15,9 @@ If you're a developer and would like your project to be listed on this page, ple
 
 - [opl's song info](https://github.com/opl-/beatsaber-stream-overlay)
 
+- TheBlackParrot's Osu! inspired song info
+  - Overlay URL: <https://theblackparrot.me/bs_overlays/2/>
+
 ### Other overlays
 
 - [Note hit overlay by ItsNovaHere](https://github.com/ItsNovaHere/hitoverlay)
