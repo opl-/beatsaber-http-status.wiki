@@ -18,6 +18,8 @@ If you're a developer and would like your project to be listed on this page, ple
 - TheBlackParrot's Osu! inspired song info
   - Overlay URL: <https://theblackparrot.me/bs_overlays/2/>
 
+- [HyldraZolxy's song info](https://github.com/HyldraZolxy/BeatSaber-Overlay)
+
 ### Note hit
 
 - [Note History by Protected](https://github.com/Protected/beatsaber-notehistory)
