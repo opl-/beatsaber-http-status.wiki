@@ -28,6 +28,8 @@ If you're a developer and would like your project to be listed on this page, ple
 
 ## Others
 
+- [NyanSaber (VNyan integration) by LumKitty](https://github.com/LumKitty/NyanSaber)
+
 - [OBSControl by XorogVEVO](https://github.com/XorogVEVO/OBSControl)
 
 - [Philips Hue integration by ShepherdJerred](https://github.com/ShepherdJerred/huesaber)
